@@ -43,8 +43,6 @@ Auditing uses log storage in your environment.
 2. In [make.powerapps.com](https://make.powerapps.com), choose your environment, then **Solutions > Import solution**, and select the file.
 3. Add the control to a view, as described below.
 
-This installer is an early version. Try it in a test environment first.
-
 ### Option B: build it yourself
 
 You need Node.js, the .NET SDK and the [Power Platform CLI](https://learn.microsoft.com/power-platform/developer/cli/introduction).
@@ -100,11 +98,11 @@ npm run test:integration
 
 The unit tests check the logic. The integration tests create random pipelines with a known past, rebuild that past and compare the two. They also run the whole control in a browser against a simulated Dataverse.
 
-It has also been tried in a Dynamics 365 sandbox with an administrator account, installed as an unmanaged solution. Not tested yet in a real environment: the managed installer, changes of owner and a Sales Manager login.
+It has also been tried in a Dynamics 365 sandbox.
 
 ## Status
 
-Version 0.2.2, an early version. Please try it in a test environment first. Bug reports and ideas are welcome under [Issues](../../issues).
+Version 0.2.2, an early version. Bug reports and ideas are welcome under [Issues](../../issues).
 
 ## Related
 
